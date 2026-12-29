@@ -1,0 +1,16 @@
+{
+  "id": "mawardi.creator-props",
+  "name": "Creator Props Pack",
+  "version": "1.0.0",
+  "description": "أدوات ومجسمات تفاعلية لفيديوهات الشرح القصيرة (9:16): كيبورد، قلم رسم، ورق مثبّت، ومفتاح تبديل مع قوالب وإرشادات تزامن صوتي.",
+  "mawardiApi": ">=1.0",
+  "type": "data",
+  "author": "Mawardi",
+  "tags": ["props", "shorts", "education", "sfx"],
+  "skills": ["skills/creator-props.md"],
+  "templates": [
+    "templates/toggle_reveal.json",
+    "templates/code_typing_beat.json"
+  ],
+  "assetsDir": "assets"
+}

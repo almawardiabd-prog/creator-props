@@ -1,0 +1,321 @@
+{
+  "id": "code_typing_beat",
+  "name": "Code Typing Beat",
+  "description": "مقطع إيقاعي مدته 3.5 ثوانٍ يدمج keyboard.svg مع نقرات key-click.wav المتزامنة ثم يُظهر الملاحظة النهائية على الورقة المثبّتة.",
+  "packId": "mawardi.creator-props",
+  "aspectRatio": "9:16",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "durationSec": 3.5,
+  "palette": {
+    "background": "#F5F0E6",
+    "ink": "#1E2421",
+    "primary": "#2B5B6C",
+    "accent": "#C86D44"
+  },
+  "variables": {
+    "codeSnippet": {
+      "type": "string",
+      "default": "npm run build",
+      "description": "سطر الكود أو الأمر الذي يظهر بالتزامن مع نقرات الكيبورد"
+    },
+    "noteTitle": {
+      "type": "string",
+      "default": "النتيجة",
+      "description": "عنوان الملاحظة النهائية"
+    },
+    "noteText": {
+      "type": "string",
+      "default": "جاهز للنشر بخطوة واحدة نظيفة.",
+      "description": "نص الملاحظة النهائية داخل المساحة الآمنة للورقة"
+    }
+  },
+  "layers": [
+    {
+      "id": "code-line-bg",
+      "type": "shape",
+      "shape": "roundedRect",
+      "startSec": 0.0,
+      "endSec": 3.5,
+      "position": { "x": 540, "y": 460 },
+      "size": { "width": 840, "height": 148 },
+      "anchor": { "x": 0.5, "y": 0.5 },
+      "style": {
+        "fill": "#1E2421",
+        "stroke": "#2B5B6C",
+        "strokeWidth": 4,
+        "cornerRadius": 22
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "from": 0.0,
+          "to": 1.0,
+          "startSec": 0.0,
+          "durationSec": 0.2,
+          "easing": "easeOutQuad"
+        }
+      ]
+    },
+    {
+      "id": "code-text",
+      "type": "text",
+      "text": "$ {{codeSnippet}}",
+      "startSec": 0.25,
+      "endSec": 3.5,
+      "position": { "x": 540, "y": 460 },
+      "size": { "width": 760, "height": 96 },
+      "anchor": { "x": 0.5, "y": 0.5 },
+      "style": {
+        "color": "#F5F0E6",
+        "fontFamily": "monospace",
+        "fontSize": 46,
+        "fontWeight": 600,
+        "align": "left",
+        "direction": "ltr"
+      },
+      "animations": [
+        {
+          "property": "typewriter",
+          "from": 0.0,
+          "to": 1.0,
+          "startSec": 0.25,
+          "durationSec": 1.55,
+          "easing": "steps(14)"
+        }
+      ]
+    },
+    {
+      "id": "keyboard",
+      "type": "asset",
+      "asset": "assets/icons/keyboard.svg",
+      "startSec": 0.0,
+      "endSec": 3.5,
+      "position": { "x": 540, "y": 1490 },
+      "size": { "width": 640, "height": 360 },
+      "anchor": { "x": 0.5, "y": 0.5 },
+      "animations": [
+        {
+          "property": "y",
+          "from": 1570,
+          "to": 1490,
+          "startSec": 0.0,
+          "durationSec": 0.25,
+          "easing": "easeOutCubic"
+        },
+        {
+          "property": "scale",
+          "from": 1.0,
+          "to": 0.97,
+          "startSec": 0.28,
+          "durationSec": 0.07,
+          "easing": "easeOutQuad"
+        },
+        {
+          "property": "scale",
+          "from": 0.97,
+          "to": 1.0,
+          "startSec": 0.35,
+          "durationSec": 0.09,
+          "easing": "easeOutQuad"
+        },
+        {
+          "property": "scale",
+          "from": 1.0,
+          "to": 0.97,
+          "startSec": 0.92,
+          "durationSec": 0.07,
+          "easing": "easeOutQuad"
+        },
+        {
+          "property": "scale",
+          "from": 0.97,
+          "to": 1.0,
+          "startSec": 0.99,
+          "durationSec": 0.09,
+          "easing": "easeOutQuad"
+        },
+        {
+          "property": "scale",
+          "from": 1.0,
+          "to": 0.955,
+          "startSec": 1.82,
+          "durationSec": 0.08,
+          "easing": "easeOutQuad"
+        },
+        {
+          "property": "scale",
+          "from": 0.955,
+          "to": 1.0,
+          "startSec": 1.9,
+          "durationSec": 0.14,
+          "easing": "spring",
+          "spring": {
+            "stiffness": 320,
+            "damping": 20,
+            "mass": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-note-paper",
+      "type": "asset",
+      "asset": "assets/icons/pinned-paper.svg",
+      "startSec": 2.0,
+      "endSec": 3.5,
+      "position": { "x": 540, "y": 970 },
+      "size": { "width": 616, "height": 704 },
+      "anchor": { "x": 0.5, "y": 0.5 },
+      "animations": [
+        {
+          "property": "opacity",
+          "from": 0.0,
+          "to": 1.0,
+          "startSec": 2.0,
+          "durationSec": 0.18,
+          "easing": "easeOutQuad"
+        },
+        {
+          "property": "scale",
+          "from": 0.78,
+          "to": 1.0,
+          "startSec": 2.0,
+          "durationSec": 0.5,
+          "easing": "spring",
+          "spring": {
+            "stiffness": 270,
+            "damping": 22,
+            "mass": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "final-note-title",
+      "type": "text",
+      "text": "{{noteTitle}}",
+      "parent": "final-note-paper",
+      "startSec": 2.2,
+      "endSec": 3.5,
+      "bounds": {
+        "x": 0.2,
+        "y": 0.31,
+        "width": 0.6,
+        "height": 0.12
+      },
+      "style": {
+        "color": "#2B5B6C",
+        "fontSize": 48,
+        "fontWeight": 700,
+        "align": "center",
+        "direction": "rtl"
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "from": 0.0,
+          "to": 1.0,
+          "startSec": 2.2,
+          "durationSec": 0.22,
+          "easing": "easeOutCubic"
+        }
+      ]
+    },
+    {
+      "id": "final-note-text",
+      "type": "text",
+      "text": "{{noteText}}",
+      "parent": "final-note-paper",
+      "startSec": 2.32,
+      "endSec": 3.5,
+      "bounds": {
+        "x": 0.19,
+        "y": 0.45,
+        "width": 0.62,
+        "height": 0.32
+      },
+      "style": {
+        "color": "#1E2421",
+        "fontSize": 38,
+        "fontWeight": 500,
+        "lineHeight": 1.45,
+        "align": "center",
+        "direction": "rtl"
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "from": 0.0,
+          "to": 1.0,
+          "startSec": 2.32,
+          "durationSec": 0.26,
+          "easing": "easeOutCubic"
+        }
+      ]
+    }
+  ],
+  "audio": [
+    {
+      "id": "key-beat-01",
+      "asset": "assets/sfx/key-click.wav",
+      "startSec": 0.28,
+      "volume": 0.3
+    },
+    {
+      "id": "key-beat-02",
+      "asset": "assets/sfx/key-click.wav",
+      "startSec": 0.42,
+      "volume": 0.26
+    },
+    {
+      "id": "key-beat-03",
+      "asset": "assets/sfx/key-click.wav",
+      "startSec": 0.56,
+      "volume": 0.28
+    },
+    {
+      "id": "key-beat-04",
+      "asset": "assets/sfx/key-click.wav",
+      "startSec": 0.74,
+      "volume": 0.27
+    },
+    {
+      "id": "key-beat-05",
+      "asset": "assets/sfx/key-click.wav",
+      "startSec": 0.92,
+      "volume": 0.31
+    },
+    {
+      "id": "key-beat-06",
+      "asset": "assets/sfx/key-click.wav",
+      "startSec": 1.08,
+      "volume": 0.27
+    },
+    {
+      "id": "key-beat-07",
+      "asset": "assets/sfx/key-click.wav",
+      "startSec": 1.24,
+      "volume": 0.29
+    },
+    {
+      "id": "key-beat-08",
+      "asset": "assets/sfx/key-click.wav",
+      "startSec": 1.44,
+      "volume": 0.28
+    },
+    {
+      "id": "key-beat-09",
+      "asset": "assets/sfx/key-click.wav",
+      "startSec": 1.62,
+      "volume": 0.3
+    },
+    {
+      "id": "key-beat-enter",
+      "asset": "assets/sfx/key-click.wav",
+      "startSec": 1.82,
+      "volume": 0.38
+    }
+  ]
+}

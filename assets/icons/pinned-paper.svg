@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 320" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Subtle offset backing sheet for tactile Japandi depth -->
+  <rect x="38" y="60" width="218" height="240" rx="10" fill="#2B5B6C" stroke="#1E2421" stroke-width="4" transform="rotate(-2.2 147 180)"/>
+
+  <!-- Primary warm paper card (safe text zone: x=52..228, y=96..268) -->
+  <rect x="28" y="48" width="224" height="246" rx="10" fill="#F5F0E6" stroke="#1E2421" stroke-width="4.5"/>
+
+  <!-- Subtle bottom-right folded corner detail -->
+  <path d="M220 294L252 262V284A10 10 0 0 1 242 294Z" fill="#2B5B6C" fill-opacity="0.16" stroke="#1E2421" stroke-width="3.2"/>
+  <path d="M220 294V272A10 10 0 0 1 230 262H252" fill="#F5F0E6" stroke="#1E2421" stroke-width="3.2"/>
+
+  <!-- Pin shadow on paper -->
+  <ellipse cx="144" cy="63" rx="13" ry="5" fill="#1E2421" fill-opacity="0.18"/>
+
+  <!-- Pushpin needle entering paper -->
+  <line x1="140" y1="44" x2="140" y2="62" stroke="#1E2421" stroke-width="4"/>
+
+  <!-- Terracotta pushpin head -->
+  <circle cx="140" cy="34" r="19" fill="#C86D44" stroke="#1E2421" stroke-width="4.5"/>
+
+  <!-- Subtle highlight arc on pushpin -->
+  <path d="M131 27A12 12 0 0 1 142 23" stroke="#F5F0E6" stroke-width="3.5"/>
+  <circle cx="140" cy="34" r="5" fill="#1E2421" fill-opacity="0.15"/>
+</svg>

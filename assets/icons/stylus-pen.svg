@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Oriented at -45 deg; nib tip sits cleanly near (52, 204) for motionPath anchoring -->
+  <g transform="rotate(-45 128 128)">
+    <!-- Fine nib tip -->
+    <path d="M20 128L42 119.5V136.5L20 128Z" fill="#1E2421" stroke="#1E2421" stroke-width="3.5"/>
+
+    <!-- Tapered warm-paper collar -->
+    <path d="M42 119.5L78 109V147L42 136.5Z" fill="#F5F0E6" stroke="#1E2421" stroke-width="4.5"/>
+
+    <!-- Terracotta accent ring -->
+    <rect x="78" y="109" width="14" height="38" fill="#C86D44" stroke="#1E2421" stroke-width="4.5"/>
+
+    <!-- Main calm-teal stylus barrel -->
+    <path d="M92 109H198V147H92Z" fill="#2B5B6C" stroke="#1E2421" stroke-width="4.5"/>
+
+    <!-- Subtle warm-paper sheen along top edge -->
+    <line x1="106" y1="118.5" x2="184" y2="118.5" stroke="#F5F0E6" stroke-width="3.2" stroke-opacity="0.45"/>
+
+    <!-- Flat-side grip button detail -->
+    <rect x="112" y="125" width="32" height="7" rx="3.5" fill="#F5F0E6" stroke="#1E2421" stroke-width="2.5"/>
+
+    <!-- End cap / rounded tail -->
+    <path d="M198 109H212A16 16 0 0 1 228 125V131A16 16 0 0 1 212 147H198Z" fill="#F5F0E6" stroke="#1E2421" stroke-width="4.5"/>
+    <line x1="208" y1="109" x2="208" y2="147" stroke="#1E2421" stroke-width="3.5"/>
+    <line x1="218" y1="120" x2="218" y2="136" stroke="#C86D44" stroke-width="3.2"/>
+
+    <!-- Minimalist pocket clip -->
+    <path d="M196 109V101A6 6 0 0 0 190 95H150" stroke="#1E2421" stroke-width="4"/>
+  </g>
+</svg>

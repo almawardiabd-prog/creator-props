@@ -1,0 +1,200 @@
+{
+  "id": "toggle_reveal",
+  "name": "Toggle Reveal",
+  "description": "انتقال سريع مدته 2.5 ثانية: تفعيل مفتاح التبديل مع صوت toggle-pop.wav ثم ظهور البطاقة الورقية المثبّتة بحركة spring.",
+  "packId": "mawardi.creator-props",
+  "aspectRatio": "9:16",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "durationSec": 2.5,
+  "palette": {
+    "background": "#F5F0E6",
+    "ink": "#1E2421",
+    "primary": "#2B5B6C",
+    "accent": "#C86D44"
+  },
+  "variables": {
+    "label": {
+      "type": "string",
+      "default": "النقطة الأهم",
+      "description": "عنوان مختصر يظهر داخل البطاقة الورقية"
+    },
+    "body": {
+      "type": "string",
+      "default": "فكرة واضحة في سطرين فقط لسهولة القراءة على شاشة الهاتف.",
+      "description": "نص الملاحظة داخل المساحة الآمنة للورقة"
+    }
+  },
+  "layers": [
+    {
+      "id": "toggle",
+      "type": "asset",
+      "asset": "assets/icons/toggle-switch.svg",
+      "startSec": 0.0,
+      "endSec": 2.5,
+      "position": { "x": 540, "y": 540 },
+      "size": { "width": 320, "height": 170 },
+      "anchor": { "x": 0.5, "y": 0.5 },
+      "animations": [
+        {
+          "property": "scale",
+          "from": 0.85,
+          "to": 1.0,
+          "startSec": 0.0,
+          "durationSec": 0.28,
+          "easing": "easeOutCubic"
+        },
+        {
+          "property": "scale",
+          "from": 1.0,
+          "to": 1.06,
+          "startSec": 0.42,
+          "durationSec": 0.1,
+          "easing": "easeOutQuad"
+        },
+        {
+          "property": "scale",
+          "from": 1.06,
+          "to": 0.94,
+          "startSec": 0.52,
+          "durationSec": 0.22,
+          "easing": "easeInOutCubic"
+        },
+        {
+          "property": "y",
+          "from": 540,
+          "to": 410,
+          "startSec": 0.56,
+          "durationSec": 0.36,
+          "easing": "easeOutCubic"
+        }
+      ]
+    },
+    {
+      "id": "paper-card",
+      "type": "asset",
+      "asset": "assets/icons/pinned-paper.svg",
+      "startSec": 0.52,
+      "endSec": 2.5,
+      "position": { "x": 540, "y": 1060 },
+      "size": { "width": 728, "height": 832 },
+      "anchor": { "x": 0.5, "y": 0.5 },
+      "animations": [
+        {
+          "property": "opacity",
+          "from": 0.0,
+          "to": 1.0,
+          "startSec": 0.52,
+          "durationSec": 0.16,
+          "easing": "easeOutQuad"
+        },
+        {
+          "property": "scale",
+          "from": 0.72,
+          "to": 1.0,
+          "startSec": 0.52,
+          "durationSec": 0.62,
+          "easing": "spring",
+          "spring": {
+            "stiffness": 280,
+            "damping": 20,
+            "mass": 1.0
+          }
+        },
+        {
+          "property": "y",
+          "from": 1220,
+          "to": 1060,
+          "startSec": 0.52,
+          "durationSec": 0.62,
+          "easing": "spring",
+          "spring": {
+            "stiffness": 260,
+            "damping": 21,
+            "mass": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "card-title",
+      "type": "text",
+      "text": "{{label}}",
+      "parent": "paper-card",
+      "startSec": 0.78,
+      "endSec": 2.5,
+      "bounds": {
+        "x": 0.2,
+        "y": 0.31,
+        "width": 0.6,
+        "height": 0.12
+      },
+      "style": {
+        "color": "#C86D44",
+        "fontSize": 52,
+        "fontWeight": 700,
+        "align": "center",
+        "direction": "rtl"
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "from": 0.0,
+          "to": 1.0,
+          "startSec": 0.78,
+          "durationSec": 0.22,
+          "easing": "easeOutCubic"
+        }
+      ]
+    },
+    {
+      "id": "card-body",
+      "type": "text",
+      "text": "{{body}}",
+      "parent": "paper-card",
+      "startSec": 0.9,
+      "endSec": 2.5,
+      "bounds": {
+        "x": 0.19,
+        "y": 0.45,
+        "width": 0.62,
+        "height": 0.34
+      },
+      "style": {
+        "color": "#1E2421",
+        "fontSize": 40,
+        "fontWeight": 500,
+        "lineHeight": 1.45,
+        "align": "center",
+        "direction": "rtl"
+      },
+      "animations": [
+        {
+          "property": "opacity",
+          "from": 0.0,
+          "to": 1.0,
+          "startSec": 0.9,
+          "durationSec": 0.28,
+          "easing": "easeOutCubic"
+        },
+        {
+          "property": "yOffset",
+          "from": 22,
+          "to": 0,
+          "startSec": 0.9,
+          "durationSec": 0.3,
+          "easing": "easeOutCubic"
+        }
+      ]
+    }
+  ],
+  "audio": [
+    {
+      "id": "sfx-toggle-pop",
+      "asset": "assets/sfx/toggle-pop.wav",
+      "startSec": 0.44,
+      "volume": 0.4
+    }
+  ]
+}
